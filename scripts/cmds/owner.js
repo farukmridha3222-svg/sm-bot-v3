@@ -21,7 +21,7 @@ module.exports = {
 │ 💘 Rᴇʟᴀᴛɪᴏɴ : Sɪɴɢʟᴇ
 │ 🎓 Pʀᴏғᴇssɪᴏɴ : ᴀᴊᴀɪʀᴀ
 │ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : ssᴄ - ᴍᴏʀᴄᴇ
-│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : ᴍʏᴍᴇɴsɪɴɢʜ
+│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : ʙʀᴀʜᴍᴀɴʙᴀʀɪᴀ
 ├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
 │ 📘 Facebook : fb.com/ᴀᴢʏx ʀᴇᴢ
 │ 💬 Messenger: m.me/61595280220384
@@ -33,7 +33,7 @@ module.exports = {
       const imgPath = path.join(cacheDir, "owner.png");
       if (!fs.existsSync(cacheDir)) fs.mkdirSync(cacheDir, { recursive: true });
 
-      const imgLink = "https://files.catbox.moe/0o0920.png";
+      const imgLink = "https://files.catbox.moe/9h7ng5.jpg.png";
       const res = await axios.get(imgLink, { responseType: "arraybuffer" });
       fs.writeFileSync(imgPath, Buffer.from(res.data));
 
