@@ -6,8 +6,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=00FFD1&background=00000000&center=true&vCenter=true&width=700&lines=SHIZU+BOT;Facebook+Messenger+Bot;Sizuka+Minamoto;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=0E7C86&background=00000000&center=true&vCenter=true&width=700&lines=SHIZU+BOT;Facebook+Messenger+Bot;Sizuka+Minamoto;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=0E7C86&background=00000000&center=true&vCenter=true&width=700&lines=SHIZU+BOT;Facebook+Messenger+Bot;Sizuka+Minamoto;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=0E7C86&background=00000000&center=true&vCenter=true&width=700&lines=ISHUU+BOT;Facebook+Messenger+Bot;Ishuu+Pakhii;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=0E7C86&background=00000000&center=true&vCenter=true&width=700&lines=ISHUU+BOT;Facebook+Messenger+Bot;Ishuu+Pakhii;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
 </picture>
 
 <br/>
@@ -16,7 +16,7 @@
 ![Node](https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Messenger-0084FF?style=for-the-badge&logo=messenger&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Owner](https://img.shields.io/badge/Owner-Ahmed%20Sumon-6E40C9?style=for-the-badge&logo=github&logoColor=white)
+![Owner](https://img.shields.io/badge/Owner-Azyx%20Rez-6E40C9?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ## ◈ About
 
-Assalamu Alaikum! **Shizu Bot** is a customizable Facebook Messenger bot built with **Node.js** and **JavaScript**.
+Assalamu Alaikum!**Ishuu Bot** is a customizable Facebook Messenger bot built with **Node.js** and **JavaScript**.
 
 The bot is designed for Messenger groups with entertainment, media downloading, AI, utility, group-management and custom commands.
 
@@ -84,9 +84,9 @@ Watch the full setup and usage tutorial on YouTube by clicking the thumbnail bel
 
 <div align="center">
 
-### 𝙎𝙐𝙈𝙊𝙉 • سُمون
+### Fahad • mridha
 
-**Ahmed Sumon**
+##Fahad Mridha**
 
 **Bot Owner & Developer**
 
@@ -94,10 +94,10 @@ Watch the full setup and usage tutorial on YouTube by clicking the thumbnail bel
 
 | Information | Details |
 |---|---|
-| 👑 Name | Ahmed Sumon |
-| 🎯 Nickname | Sumon / Prime |
+| 👑 Name | Fahad Mridha |
+| 🎯 Nickname | Fahuu / Prime |
 | 📍 Hometown | Mymensingh, Bangladesh |
-| 🤖 Project | Shizu Bot |
+| 🤖 Project | Ishuu Bot |
 | 👑 Role | Owner / Developer |
 
 ---
