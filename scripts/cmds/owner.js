@@ -8,7 +8,7 @@ module.exports = {
     version: "1.3.0",
     author: "Fahad",
     role: 0,
-    shortDescription: "Owner information with image",
+    shortDescription: "Owner ",
     category: "Information",
     guide: "{pn}owner"
   },
