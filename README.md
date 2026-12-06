@@ -86,7 +86,7 @@ Watch the full setup and usage tutorial on YouTube by clicking the thumbnail bel
 
 ### Fahad • mridha
 
-##Fahad Mridha**
+**Fahad Mridha**
 
 **Bot Owner & Developer**
 
